@@ -4,6 +4,7 @@
 - if u want the use codes or make it better give credits
 - For edu purposes
 - And give to star ⭐ :d
+- Protect and license your Python projects with [PyMasker](https://pymasker.com).
 
 ## Features
 - AutoEnchant Book
